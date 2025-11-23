@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22505" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="gTV-IL-0wX" customClass="StepCollectionViewCell" customModule="DesignSystem">
+            <rect key="frame" x="0.0" y="0.0" width="183" height="65"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="183" height="65"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="dDF-n6-lS3">
+                        <rect key="frame" x="0.0" y="0.0" width="183" height="65"/>
+                        <subviews>
+                            <view clipsSubviews="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="n3P-iO-R4x">
+                                <rect key="frame" x="0.0" y="11.666666666666666" width="79.666666666666671" height="1"/>
+                                <color key="backgroundColor" name="Foundation Main White Color"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="1" id="yZ4-ei-aUi"/>
+                                </constraints>
+                            </view>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="t7L-gg-Ovy">
+                                <rect key="frame" x="79.666666666666671" y="0.0" width="24" height="24"/>
+                                <color key="tintColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="24" id="a88-ue-ti3"/>
+                                    <constraint firstAttribute="width" constant="24" id="dSl-9V-Cny"/>
+                                </constraints>
+                            </imageView>
+                            <view clipsSubviews="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="5Je-uF-HnA">
+                                <rect key="frame" x="103.66666666666669" y="11.666666666666666" width="79.333333333333314" height="1"/>
+                                <color key="backgroundColor" name="Foundation Main White Color"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="1" id="14U-Cz-TPi"/>
+                                </constraints>
+                            </view>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="j69-jg-Cys">
+                                <rect key="frame" x="4" y="24" width="175" height="41"/>
+                                <string key="text">الوقف المبلغ
+عنه</string>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="j69-jg-Cys" firstAttribute="top" secondItem="t7L-gg-Ovy" secondAttribute="bottom" id="33A-E4-CWx"/>
+                            <constraint firstItem="t7L-gg-Ovy" firstAttribute="top" secondItem="dDF-n6-lS3" secondAttribute="top" id="Hq3-jv-Vwa"/>
+                            <constraint firstItem="n3P-iO-R4x" firstAttribute="trailing" secondItem="t7L-gg-Ovy" secondAttribute="leading" id="QAo-h6-w2k"/>
+                            <constraint firstItem="n3P-iO-R4x" firstAttribute="leading" secondItem="dDF-n6-lS3" secondAttribute="leading" id="acL-bu-sgt"/>
+                            <constraint firstAttribute="trailing" secondItem="j69-jg-Cys" secondAttribute="trailing" constant="4" id="b6y-i1-8t6"/>
+                            <constraint firstItem="j69-jg-Cys" firstAttribute="leading" secondItem="dDF-n6-lS3" secondAttribute="leading" constant="4" id="bRS-Qb-BlC"/>
+                            <constraint firstItem="t7L-gg-Ovy" firstAttribute="centerX" secondItem="dDF-n6-lS3" secondAttribute="centerX" id="g3t-4c-M3e"/>
+                            <constraint firstAttribute="trailing" secondItem="5Je-uF-HnA" secondAttribute="trailing" id="lrM-cm-zmQ"/>
+                            <constraint firstItem="n3P-iO-R4x" firstAttribute="centerY" secondItem="t7L-gg-Ovy" secondAttribute="centerY" id="m9W-3N-a8A"/>
+                            <constraint firstItem="t7L-gg-Ovy" firstAttribute="trailing" secondItem="5Je-uF-HnA" secondAttribute="leading" id="pXW-q6-zE4"/>
+                            <constraint firstAttribute="bottom" secondItem="j69-jg-Cys" secondAttribute="bottom" id="sXz-6S-DtV"/>
+                            <constraint firstItem="5Je-uF-HnA" firstAttribute="centerY" secondItem="t7L-gg-Ovy" secondAttribute="centerY" id="xGm-z0-A7v"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="ZTg-uK-7eu"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="dDF-n6-lS3" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="1D2-Nq-1Cx"/>
+                <constraint firstAttribute="trailing" secondItem="dDF-n6-lS3" secondAttribute="trailing" id="2Xa-eB-JiW"/>
+                <constraint firstAttribute="bottom" secondItem="dDF-n6-lS3" secondAttribute="bottom" id="TR6-T8-cGc"/>
+                <constraint firstItem="dDF-n6-lS3" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="jgG-4A-XqD"/>
+            </constraints>
+            <size key="customSize" width="183" height="68"/>
+            <connections>
+                <outlet property="containerView" destination="dDF-n6-lS3" id="6DH-uN-YmZ"/>
+                <outlet property="stepImageView" destination="t7L-gg-Ovy" id="YqY-U3-s2X"/>
+                <outlet property="stepLeftSeperatorView" destination="n3P-iO-R4x" id="Jhs-ec-45N"/>
+                <outlet property="stepRightSeperatorView" destination="5Je-uF-HnA" id="x6M-tQ-WPY"/>
+                <outlet property="stepTitleLabel" destination="j69-jg-Cys" id="dtv-DI-Xub"/>
+            </connections>
+            <point key="canvasLocation" x="106.10687022900763" y="26.056338028169016"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <namedColor name="Foundation Main White Color">
+            <color red="0.32899999618530273" green="0.32400000095367432" blue="0.4779999852180481" alpha="0.33000001311302185" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>
